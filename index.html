@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Good Morning ☀️</title>
+
+<style>
+
+body{
+    margin:0;
+    overflow:hidden;
+    height:100vh;
+    background:linear-gradient(#87CEEB,#dff6ff);
+    font-family:Arial,sans-serif;
+}
+
+.sun{
+    position:absolute;
+    top:50px;
+    right:100px;
+    font-size:100px;
+    animation:floatSun 4s infinite ease-in-out;
+}
+
+@keyframes floatSun{
+    50%{
+        transform:translateY(-10px);
+    }
+}
+
+.cloud{
+    position:absolute;
+    font-size:70px;
+}
+
+.cloud1{
+    top:80px;
+    animation:cloudMove 30s linear infinite;
+}
+
+.cloud2{
+    top:180px;
+    animation:cloudMove 40s linear infinite;
+}
+
+@keyframes cloudMove{
+    from{left:-200px;}
+    to{left:110%;}
+}
+
+.ground{
+    position:absolute;
+    bottom:0;
+    width:100%;
+    height:180px;
+    background:#4CAF50;
+}
+
+.bear{
+    position:absolute;
+    bottom:120px;
+    left:0;
+    font-size:120px;
+    animation:walk 20s linear infinite;
+}
+
+@keyframes walk{
+    from{
+        left:-150px;
+    }
+    to{
+        left:110%;
+    }
+}
+
+.messageButton{
+    position:absolute;
+    top:250px;
+    left:50%;
+    transform:translateX(-50%);
+    padding:15px 25px;
+    border:none;
+    border-radius:15px;
+    font-size:18px;
+    cursor:pointer;
+}
+
+.letter{
+    position:absolute;
+    top:320px;
+    left:50%;
+    transform:translateX(-50%);
+    width:70%;
+    max-width:700px;
+
+    background:white;
+    padding:25px;
+    border-radius:20px;
+
+    display:none;
+
+    box-shadow:0 0 20px rgba(0,0,0,0.2);
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="sun">☀️</div>
+
+<div class="cloud cloud1">☁️</div>
+<div class="cloud cloud2">☁️</div>
+
+<div class="bear">🐻</div>
+
+<button class="messageButton" onclick="openLetter()">
+📜 Open Letter
+</button>
+
+<div class="letter" id="letter">
+
+<h2>🌷 Good Morning 🌷</h2>
+
+<p>
+I hope you have a beautiful day today.
+</p>
+
+<p>
+If there is still a dream you haven't achieved yet,
+keep chasing it.
+</p>
+
+<p>
+Never give up.
+Never stop learning.
+Never stop believing in yourself.
+</p>
+
+<p>
+This world is full of surprises. 🌈
+</p>
+
+<p>
+Some surprises will make you smile,
+some will make you stronger.
+</p>
+
+<p>
+Keep moving forward.
+You can do more than you think. ☀️
+</p>
+
+</div>
+
+<div class="ground"></div>
+
+<script>
+
+function openLetter(){
+    document.getElementById("letter").style.display="block";
+}
+
+</script>
+
+</body>
+  </html>
